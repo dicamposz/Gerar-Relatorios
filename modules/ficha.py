@@ -1,4 +1,4 @@
-class arquivo_ficha:
+class Arquivo_ficha:
 
     def processar_arquivo():
         print("Processou no python!")

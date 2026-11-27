@@ -1,4 +1,4 @@
-class arquivo_gerencial:
+class Arquivo_gerencial:
 
     def processar_gerencial_nac():
         return "NACIONAL"
@@ -11,10 +11,10 @@ class arquivo_gerencial:
     def processar_arquivo(tipo):
         match tipo:
             case 1:
-                arquivo_gerencial.processar_gerencial_nac()
+                Arquivo_gerencial.processar_gerencial_nac()
             case 2:
-                arquivo_gerencial.processar_gerencial_reg()
+                Arquivo_gerencial.processar_gerencial_reg()
             case 3:
-                arquivo_gerencial.processar_gerencial_mov()
+                Arquivo_gerencial.processar_gerencial_mov()
             case _:
                 print("Tipo selecionado é invalido!")
